@@ -1,0 +1,15 @@
+[project]
+name = "tpacmon-explorer"
+version = "0.1.0"
+description = "Interactive Streamlit explorer for trained tpacmon models"
+requires-python = ">=3.9"
+dependencies = [
+    "streamlit>=1.30",
+    "plotly>=5.0",
+    "pandas",
+    "numpy",
+    "tpacmon",
+]
+
+[project.scripts]
+tpacmon-explorer = "app:main"
